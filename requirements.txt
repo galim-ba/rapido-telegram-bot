@@ -1,0 +1,7 @@
+python-telegram-bot==20.7
+selenium==4.15.0
+pandas==2.1.3
+numpy==1.24.3
+beautifulsoup4==4.12.2
+requests==2.31.0
+pytz==2023.3
